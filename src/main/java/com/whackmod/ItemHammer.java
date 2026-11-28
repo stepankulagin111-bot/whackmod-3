@@ -6,7 +6,7 @@ import net.minecraft.item.Item;
 public class ItemHammer extends Item {
     public ItemHammer() {
         setRegistryName(WhackMod.MODID, "hammer");
-        setUnlocalizedName(WhackMod.MODID + ".hammer");
+        setTranslationKey(WhackMod.MODID + ".hammer");
         setCreativeTab(CreativeTabs.TOOLS);
         setMaxStackSize(1);
     }
