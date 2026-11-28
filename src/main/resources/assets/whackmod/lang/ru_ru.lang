@@ -1,0 +1,6 @@
+item.whackmod.hammer.name=Молоток
+whackmod.start=§6Игра началась! Бей жителей по голове молотком %s секунд!
+whackmod.end=§aВремя вышло! Твой счёт: %s
+whackmod.hit=§eБонк! Счёт: %s | Осталось: %s с
+whackmod.bonk=§eБонк!
+whackmod.miss=§cМимо! Целься в голову!

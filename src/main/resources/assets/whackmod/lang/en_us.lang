@@ -1,0 +1,6 @@
+item.whackmod.hammer.name=Hammer
+whackmod.start=§6Game on! Whack villagers on the head for %s seconds!
+whackmod.end=§aTime's up! Your score: %s
+whackmod.hit=§eBonk! Score: %s | Left: %s s
+whackmod.bonk=§eBonk!
+whackmod.miss=§cMiss! Aim for the head!
