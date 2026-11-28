@@ -2,11 +2,11 @@ buildscript {
     repositories {
         mavenCentral()
         maven { url = "https://maven.minecraftforge.net/" }
-        maven { url = "https://repo.spongepowered.org/maven" }
-        jcenter()
     }
     dependencies {
-        classpath 'net.minecraftforge.gradle:ForgeGradle:2.3-SNAPSHOT'
+        classpath("com.anatawa12.forge:ForgeGradle:2.3-1.0.+") {
+            changing = true
+        }
     }
 }
 
@@ -25,7 +25,7 @@ tasks.withType(JavaCompile) {
 }
 
 minecraft {
-    version = "1.12.2-14.23.5.2864"
+    version = "1.12.2-14.23.5.2860"
     runDir = "run"
     mappings = "stable_39"
 }
