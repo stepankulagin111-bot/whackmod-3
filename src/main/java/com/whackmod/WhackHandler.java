@@ -53,7 +53,7 @@ public class WhackHandler {
         // Попали ли в голову?
         Vec3d eye = player.getPositionEyes(1.0F);
         Vec3d look = player.getLookVec();
-        Vec3d end = eye.addVector(look.x * 6, look.y * 6, look.z * 6);
+        Vec3d end = eye.add(look.x * 6, look.y * 6, look.z * 6);
         RayTraceResult r = v.getEntityBoundingBox().calculateIntercept(eye, end);
         boolean head = r != null && r.hitVec.y >= v.posY + v.height - 0.5;
 
